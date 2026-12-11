@@ -1,0 +1,6 @@
+{
+  "name": "ORSC USTHB — Operations Research Society Club",
+  "description": "Official interactive CRT & WebGL web showcase for the Operations Research Society Club (ORSC) at the Faculty of Mathematics, USTHB (Algiers).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

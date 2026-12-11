@@ -1,0 +1,124 @@
+{
+  "club": {
+    "name": "Operations Research Society Club",
+    "shortName": "ORSC",
+    "institution": "Faculty of Mathematics, USTHB",
+    "location": "Bab Ezzouar, Algiers, Algeria",
+    "tagline": "Believe in yourself first. The power of math second.",
+    "email": "[Club Contact Email]",
+    "year": "2026",
+    "socials": [
+      { "label": "Instagram", "url": "https://www.instagram.com/orsocietyclub/" },
+      { "label": "YouTube", "url": "https://www.youtube.com/c/operationsresearchsocietyclub" },
+      { "label": "GitHub", "url": "https://github.com/ORSClub" },
+      { "label": "LinkedIn", "url": "[LinkedIn URL]" }
+    ]
+  },
+  "recruitment": {
+    "isOpen": false,
+    "cycleLabel": "[Next Recruitment Window]",
+    "openCtaText": "Apply Now",
+    "formUrl": "[Application Form URL]",
+    "closedTitle": "Recruitment Is Currently Closed",
+    "closedMessage": "Applications for this cycle are closed. Follow @orsocietyclub or reach out via Email for the next IceBreaker & recruitment window."
+  },
+  "stats": [
+    { "label": "Active Members", "value": "[Member Count]" },
+    { "label": "Workshops & Sessions", "value": "[Workshop Count]" },
+    { "label": "Open-Source Projects", "value": "5+" }
+  ],
+  "tapes": [
+    {
+      "id": "orsc-overview",
+      "slug": "orsc-overview",
+      "title": "ORSC · OVERVIEW",
+      "subtitle": "OPTIMIZATION • COMMUNITY • USTHB",
+      "tags": ["CLUB", "2026", "OVERVIEW"],
+      "coverImage": "/assets/comps/beat2_community_whatwedo.jpg",
+      "nextTapeSlug": "intelliroute"
+    },
+    {
+      "id": "intelliroute",
+      "slug": "intelliroute",
+      "title": "IntelliRoute EMS",
+      "subtitle": "ROUTING • SIMULATION • 2026",
+      "tags": ["ROUTING", "SIMULATION", "WEB"],
+      "coverImage": "/assets/comps/beat5_horizontal_case.jpg",
+      "repoUrl": "[IntelliRoute Repo URL]",
+      "nextTapeSlug": "knapsack"
+    },
+    {
+      "id": "knapsack",
+      "slug": "knapsack",
+      "title": "ORSC Knapsack",
+      "subtitle": "COMBINATORIAL • PYTHON • 2023",
+      "tags": ["OPTIMIZATION", "PYTHON"],
+      "coverImage": "/assets/comps/beat1_arcmarumo_carousel.jpg",
+      "repoUrl": "https://github.com/ORSClub/ORSC-Knapsack",
+      "nextTapeSlug": "monte-carlo"
+    },
+    {
+      "id": "monte-carlo",
+      "slug": "monte-carlo",
+      "title": "Monte Carlo Pi",
+      "subtitle": "STOCHASTIC • JAVASCRIPT • 2023",
+      "tags": ["SIMULATION", "JS"],
+      "coverImage": "/assets/comps/beat1_arcmarumo_carousel.jpg",
+      "repoUrl": "https://github.com/ORSClub/monte_carlo_pi_estimation_ORSC",
+      "nextTapeSlug": "whale-opt"
+    },
+    {
+      "id": "whale-opt",
+      "slug": "whale-opt",
+      "title": "Whale Optimization",
+      "subtitle": "METAHEURISTIC • JUPYTER • 2023",
+      "tags": ["SWARM", "ACKLEY"],
+      "coverImage": "/assets/comps/beat1_arcmarumo_carousel.jpg",
+      "repoUrl": "https://github.com/ORSClub/Whale-Optimization-Algorithm",
+      "nextTapeSlug": "workshops"
+    },
+    {
+      "id": "workshops",
+      "slug": "workshops",
+      "title": "ORSC Workshops",
+      "subtitle": "PYTHON • WEB • TRAINING",
+      "tags": ["WORKSHOPS", "OPEN SOURCE"],
+      "coverImage": "/assets/comps/beat2_community_whatwedo.jpg",
+      "repoUrl": "https://github.com/ORSClub/ORSC-Workshops",
+      "nextTapeSlug": "orsc-overview"
+    }
+  ],
+  "communityHotspots": [
+    { "id": "h1", "name": "[President Name]", "role": "President", "xPercent": 22, "yPercent": 42, "cursorColor": "#E0532C" },
+    { "id": "h2", "name": "[DPA Lead Name]", "role": "DPA Lead", "xPercent": 48, "yPercent": 38, "cursorColor": "#38BDF8" },
+    { "id": "h3", "name": "[DCM Lead Name]", "role": "DCM Lead", "xPercent": 74, "yPercent": 45, "cursorColor": "#F59E0B" }
+  ],
+  "activities": [
+    {
+      "title": "Training & Workshops",
+      "metric": "40%",
+      "description": "Practical workshops on optimization, data science, AI, and web development."
+    },
+    {
+      "title": "Applied Projects",
+      "metric": "30%",
+      "description": "Real-world operations research modeling, data analysis, and simulation."
+    },
+    {
+      "title": "Hackathons & Stands",
+      "metric": "30%",
+      "description": "National and international competitions and inter-club collaborations."
+    }
+  ],
+  "departments": [
+    { "code": "HR", "fullName": "Human Resources", "description": "Manage members, recruitment, and internal motivation." },
+    { "code": "DCM", "fullName": "Design & Creative Media", "description": "Visual identity, club analytics, and online presence." },
+    { "code": "ER", "fullName": "External Relations", "description": "Partnerships, sponsorships, and external communication." },
+    { "code": "DPA", "fullName": "Projects & Activities", "description": "Organize workshops, technical projects, and competitions." }
+  ],
+  "officers": [
+    { "name": "[President Name]", "role": "President", "department": "Executive", "photoUrl": null },
+    { "name": "[Vice President Name]", "role": "Vice President", "department": "Executive", "photoUrl": null },
+    { "name": "[Secretary Name]", "role": "General Secretary", "department": "Executive", "photoUrl": null }
+  ]
+}

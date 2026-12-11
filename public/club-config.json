@@ -1,0 +1,299 @@
+{
+  "club": {
+    "name": "Operations Research Society Club",
+    "shortName": "ORSC",
+    "institution": "Faculty of Mathematics, USTHB",
+    "location": "Bab Ezzouar, Algiers, Algeria",
+    "tagline": "Believe in yourself first. The power of math second.",
+    "bio": "The student community for Operations Research and Mathematics at USTHB, translating abstract optimization theory into real-world algorithms, workshops, and applied engineering.",
+    "email": "[Club Contact Email]",
+    "year": "2026",
+    "founded": "2018",
+    "socials": [
+      { "label": "Instagram", "url": "https://www.instagram.com/orsocietyclub/" },
+      { "label": "YouTube", "url": "https://www.youtube.com/c/operationsresearchsocietyclub" },
+      { "label": "GitHub", "url": "https://github.com/ORSClub" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/company/operations-research-society-club/" }
+    ]
+  },
+  "recruitment": {
+    "isOpen": false,
+    "cycleLabel": "[Next Recruitment Window]",
+    "openCtaText": "Apply Now",
+    "formUrl": "[Application Form URL]",
+    "closedTitle": "Recruitment Is Currently Closed",
+    "closedMessage": "Applications for this cycle are closed. Follow @orsocietyclub or reach out via Email for the next IceBreaker & recruitment window."
+  },
+  "stats": [
+    { "label": "Active Members", "value": "[Member Count]" },
+    { "label": "Workshops & Sessions", "value": "[Workshop Count]" },
+    { "label": "Open-Source Projects", "value": "5+" }
+  ],
+  "tapes": [
+    {
+      "id": "orsc-overview",
+      "slug": "orsc-overview",
+      "catalogNo": "001",
+      "year": "2026",
+      "title": "ORSC Overview",
+      "shortTitle": "ORSC OVERVIEW",
+      "summary": "Operations Research Society Club at the Faculty of Mathematics, USTHB Algiers",
+      "subtitle": "OPTIMIZATION • COMMUNITY • USTHB",
+      "tags": ["CLUB", "USTHB", "OVERVIEW"],
+      "accent": "#2DD4BF",
+      "secondaryAccent": "#F5E1B8",
+      "coverImage": "/src/assets/images/orsc_community_workshop_1796989350350.jpg",
+      "artCrop": "full",
+      "repoUrl": "https://github.com/ORSClub",
+      "nextTapeSlug": "orsc-projects",
+      "brief": "Founded inside the Faculty of Mathematics at USTHB, ORSC unites students passionate about Operations Research, combinatorial optimization, data science, and applied software engineering across four active departments (HR, DCM, ER, DPA).",
+      "focusMetrics": [
+        { "label": "TRAINING", "value": "40% Workshops" },
+        { "label": "APPLIED", "value": "30% Open Projects" },
+        { "label": "EVENTS", "value": "30% Hackathons" }
+      ],
+      "algorithmType": "overview"
+    },
+    {
+      "id": "orsc-projects",
+      "slug": "orsc-projects",
+      "catalogNo": "002",
+      "year": "2026",
+      "title": "ORSC Projects",
+      "shortTitle": "ORSC PROJECTS",
+      "summary": "Applied optimization solvers: IntelliRoute EMS, Knapsack, Monte Carlo Pi & Whale Swarm",
+      "subtitle": "ROUTING • SOLVERS • METAHEURISTICS",
+      "tags": ["PROJECTS", "SOLVERS", "OPEN SOURCE"],
+      "accent": "#E0532C",
+      "secondaryAccent": "#2DD4BF",
+      "coverImage": "/src/assets/images/vhs_intelliroute_art_1796989345537.jpg",
+      "artCrop": "center-portrait",
+      "repoUrl": "https://github.com/ORSClub",
+      "nextTapeSlug": "orsc-workshops",
+      "brief": "From IntelliRoute EMS dynamic emergency dispatch on Algiers street graphs to Python 0/1 Knapsack benchmarks, Monte Carlo stochastic estimators, and Whale Optimization bio-inspired metaheuristics — every ORSC project turns classroom math into running open-source software.",
+      "focusMetrics": [
+        { "label": "FLAGSHIP", "value": "IntelliRoute EMS (A*)" },
+        { "label": "SOLVERS", "value": "Knapsack · Whale · MC" },
+        { "label": "GITHUB", "value": "github.com/ORSClub" }
+      ],
+      "algorithmType": "routing"
+    },
+    {
+      "id": "orsc-workshops",
+      "slug": "orsc-workshops",
+      "catalogNo": "003",
+      "year": "2026",
+      "title": "ORSC Workshops",
+      "shortTitle": "ORSC WORKSHOPS",
+      "summary": "Hands-on Python, Linear Programming, Data Analytics & Web Development bootcamps",
+      "subtitle": "PYTHON • OPTIMIZATION • TRAINING",
+      "tags": ["WORKSHOPS", "PYTHON", "TRAINING"],
+      "accent": "#F5E1B8",
+      "secondaryAccent": "#E0532C",
+      "coverImage": "/assets/aistudio/beat2_community_whatwedo_08e000d8.jpg",
+      "artCrop": "full",
+      "repoUrl": "https://github.com/ORSClub/ORSC-Workshops",
+      "nextTapeSlug": "orsc-hackathons",
+      "brief": "Practical weekly labs covering Simplex & duality theorems, PuLP/SciPy modeling, Python data science pipelines, and 'Build Your First Web Page' sessions bridging mathematical rigor with software craftsmanship.",
+      "focusMetrics": [
+        { "label": "FORMAT", "value": "Hands-on Campus Labs" },
+        { "label": "TRACKS", "value": "Python · OR · Web" },
+        { "label": "ACCESS", "value": "Open Notebooks" }
+      ],
+      "algorithmType": "workshops"
+    },
+    {
+      "id": "orsc-hackathons",
+      "slug": "orsc-hackathons",
+      "catalogNo": "004",
+      "year": "2026",
+      "title": "ORSC Hackathons",
+      "shortTitle": "ORSC HACKATHONS",
+      "summary": "Competitive modeling sprints, IntelliRoute Hackathon & Tower of Hanoi challenges",
+      "subtitle": "COMPETITIONS • SPRINTS • INNOVATION",
+      "tags": ["HACKATHONS", "MODELING", "SPRINTS"],
+      "accent": "#F59E0B",
+      "secondaryAccent": "#2DD4BF",
+      "coverImage": "/src/assets/images/vhs_knapsack_art_1796989348491.jpg",
+      "artCrop": "center-portrait",
+      "repoUrl": "https://github.com/ORSClub",
+      "nextTapeSlug": "orsc-community",
+      "brief": "High-intensity algorithmic sprints and national student competitions where USTHB teams formulate real-world logistics, routing, and combinatorial optimization problems under time pressure.",
+      "focusMetrics": [
+        { "label": "CHALLENGES", "value": "IntelliRoute · Hanoi" },
+        { "label": "DISCIPLINE", "value": "NP-Hard Modeling" },
+        { "label": "FORMAT", "value": "24h–48h Team Sprints" }
+      ],
+      "algorithmType": "montecarlo"
+    },
+    {
+      "id": "orsc-community",
+      "slug": "orsc-community",
+      "catalogNo": "005",
+      "year": "2026",
+      "title": "ORSC Community",
+      "shortTitle": "ORSC COMMUNITY",
+      "summary": "ORS IceBreaker, Huawei ICT Job Fair, alumni career panels & inter-club stands",
+      "subtitle": "ICEBREAKER • INDUSTRY • ALUMNI",
+      "tags": ["COMMUNITY", "EVENTS", "ALUMNI"],
+      "accent": "#38BDF8",
+      "secondaryAccent": "#E0532C",
+      "coverImage": "/src/assets/images/usthb_auditorium_clean_master_1797012842053.jpg",
+      "artCrop": "full",
+      "repoUrl": "https://www.instagram.com/orsocietyclub/",
+      "nextTapeSlug": "orsc-overview",
+      "brief": "Connecting USTHB Faculty of Mathematics students with Operations Research alumni, engineering leaders, Huawei ICT Job Fair recruiters, and campus-wide scientific clubs across Algiers.",
+      "focusMetrics": [
+        { "label": "ANNUAL", "value": "ORS IceBreaker Meetup" },
+        { "label": "INDUSTRY", "value": "Huawei ICT Job Fair" },
+        { "label": "NETWORK", "value": "HR · DCM · ER · DPA" }
+      ],
+      "algorithmType": "overview"
+    }
+  ],
+  "communityHotspots": [
+    { "id": "h1", "name": "[President Name]", "role": "President", "xPercent": 24, "yPercent": 42, "cursorColor": "#E0532C" },
+    { "id": "h2", "name": "[DPA Lead Name]", "role": "DPA Lead", "xPercent": 51, "yPercent": 36, "cursorColor": "#2DD4BF" },
+    { "id": "h3", "name": "[DCM Lead Name]", "role": "DCM Lead", "xPercent": 76, "yPercent": 46, "cursorColor": "#F59E0B" }
+  ],
+  "activities": [
+    {
+      "title": "Training & Workshops",
+      "metric": "40%",
+      "description": "Practical workshops on optimization, data science, AI, and web development."
+    },
+    {
+      "title": "Applied Projects",
+      "metric": "30%",
+      "description": "Real-world operations research modeling, data analysis, and simulation."
+    },
+    {
+      "title": "Hackathons & Stands",
+      "metric": "30%",
+      "description": "National and international competitions and inter-club collaborations."
+    }
+  ],
+  "missionPillars": [
+    { "index": "01", "title": "Advance Operational Research", "description": "Elevate mathematical optimization and decision science across USTHB." },
+    { "index": "02", "title": "Bridge to Careers", "description": "Connect math students with engineering leaders, researchers, and industry fairs." },
+    { "index": "03", "title": "Theory into Practice", "description": "Transform Simplex, graphs, and heuristics into open-source running software." },
+    { "index": "04", "title": "Peer & Academic Support", "description": "Cultivate collaborative study groups, mentorship, and algorithmic confidence." }
+  ],
+  "departments": [
+    { "code": "HR", "fullName": "Human Resources", "members": "([Members])", "description": "Manage members, recruitment, and internal motivation." },
+    { "code": "DCM", "fullName": "Design & Creative Media", "members": "([Members])", "description": "Visual identity, club analytics, and online presence." },
+    { "code": "ER", "fullName": "External Relations", "members": "([Members])", "description": "Partnerships, sponsorships, and external communication." },
+    { "code": "DPA", "fullName": "Projects & Activities", "members": "([Members])", "description": "Organize workshops, technical projects, and competitions." }
+  ],
+  "achievements": [
+    "Huawei ICT Job Fair 2024 Stand & Showcase",
+    "5+ Open-Source Optimization Solvers on GitHub",
+    "ORS IceBreaker Annual USTHB Meetup",
+    "Tower of Hanoi Combinatorial Challenge",
+    "Python, Web & Linear Programming Bootcamps",
+    "Inter-Club Scientific Collaborations"
+  ],
+  "history": [
+    { "title": "IntelliRoute & WebGL Archive", "period": "2025–2026" },
+    { "title": "Huawei ICT Fair & Python Series", "period": "2024–2025" },
+    { "title": "Open-Source Solvers Release", "period": "2022–2024" },
+    { "title": "Founding at Faculty of Math, USTHB", "period": "2018–2022" }
+  ],
+  "officers": [
+    { "name": "[President Name]", "role": "President", "department": "Executive", "photoUrl": null },
+    { "name": "[Vice President Name]", "role": "Vice President", "department": "Executive", "photoUrl": null },
+    { "name": "[Secretary Name]", "role": "General Secretary", "department": "Executive", "photoUrl": null }
+  ],
+  "newsItems": [
+    {
+      "id": "n1",
+      "title": "ORS IceBreaker",
+      "category": "ANNUAL MEETUP",
+      "date": "OCT 2026",
+      "summary": "Welcoming new USTHB Faculty of Mathematics students into Operations Research with live puzzles and department showcases.",
+      "image": "/src/assets/images/orsc_community_workshop_1796989350350.jpg",
+      "slug": "orsc-community"
+    },
+    {
+      "id": "n2",
+      "title": "IntelliRoute",
+      "category": "OR HACKATHON",
+      "date": "MAY 2026",
+      "summary": "Dynamic EMS routing engine combining heuristic shortest-path algorithms with real-time urban dispatch visualization.",
+      "image": "/src/assets/images/vhs_intelliroute_art_1796989345537.jpg",
+      "slug": "orsc-projects"
+    },
+    {
+      "id": "n3",
+      "title": "Huawei ICT Fair",
+      "category": "PARTNERSHIP 2024",
+      "date": "DEC 2024",
+      "summary": "ORSC exhibition stand connecting mathematics students directly with ICT engineers and recruiters in Algiers.",
+      "image": "/assets/aistudio/beat2_community_whatwedo_08e000d8.jpg",
+      "slug": "orsc-community"
+    },
+    {
+      "id": "n4",
+      "title": "Python Workshops",
+      "category": "DATA SCIENCE & OR",
+      "date": "MAR 2026",
+      "summary": "Hands-on Jupyter labs covering linear programming, PuLP/SciPy modeling, and algorithmic problem solving.",
+      "image": "/src/assets/images/vhs_knapsack_art_1796989348491.jpg",
+      "slug": "orsc-workshops"
+    },
+    {
+      "id": "n5",
+      "title": "USTHB Tech Day",
+      "category": "USTHB × ORSC",
+      "date": "FEB 2026",
+      "summary": "Inter-club showcase featuring combinatorial Tower of Hanoi speed challenges and live solver demos.",
+      "image": "/assets/aistudio/beat0_faculty_crt_0eb5c24b.jpg",
+      "slug": "orsc-hackathons"
+    },
+    {
+      "id": "n6",
+      "title": "Career Panel",
+      "category": "ALUMNI & INDUSTRY",
+      "date": "JAN 2026",
+      "summary": "Operations Research alumni sharing real-world career paths in logistics, quantitative modeling, and ML engineering.",
+      "image": "/src/assets/images/usthb_auditorium_clean_master_1797012842053.jpg",
+      "slug": "orsc-community"
+    },
+    {
+      "id": "n7",
+      "title": "Monte Carlo Lab",
+      "category": "STOCHASTIC SIM",
+      "date": "NOV 2025",
+      "summary": "Interactive browser simulation demonstrating probabilistic convergence and variance reduction techniques.",
+      "image": "/src/assets/images/vhs_montecarlo_art_1796989348905.jpg",
+      "slug": "orsc-projects"
+    },
+    {
+      "id": "n8",
+      "title": "Swarm Heuristics",
+      "category": "METAHEURISTICS",
+      "date": "APR 2026",
+      "summary": "Exploring Whale Optimization Algorithm trajectories across multi-modal Ackley and Rastrigin surfaces.",
+      "image": "/src/assets/images/vhs_whale_art_1796989348552.jpg",
+      "slug": "orsc-projects"
+    },
+    {
+      "id": "n9",
+      "title": "Linear Programming",
+      "category": "BOOTCAMP SERIES",
+      "date": "FEB 2026",
+      "summary": "From Simplex tableaus to duality theorems — building intuition for constrained optimization.",
+      "image": "/src/assets/images/vhs_knapsack_art_1796989348491.jpg",
+      "slug": "orsc-workshops"
+    },
+    {
+      "id": "n10",
+      "title": "Web Dev Track",
+      "category": "OPEN WORKSHOPS",
+      "date": "DEC 2025",
+      "summary": "Helping math students ship interactive visualizers for their algorithms on the modern web.",
+      "image": "/src/assets/images/orsc_community_workshop_1796989350350.jpg",
+      "slug": "orsc-workshops"
+    }
+  ]
+}
